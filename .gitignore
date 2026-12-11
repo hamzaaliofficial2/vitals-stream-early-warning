@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# PhysioNet data and everything derived from it: fetched, never committed
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+*.egg-info/
+*.parquet
+*.duckdb
