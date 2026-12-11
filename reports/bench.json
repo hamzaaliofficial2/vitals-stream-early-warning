@@ -1,0 +1,236 @@
+{
+  "feed": {
+    "patients": 11836,
+    "clean_readings": 2099076,
+    "sent_events": 2134327,
+    "faults": {
+      "none": 2075830,
+      "duplicate": 41597,
+      "late": 14697,
+      "artefact": 2203
+    },
+    "lost_readings": 6346,
+    "arrival_delay_min": {
+      "p50": 0.14,
+      "p99": 1.91,
+      "max": 182.8
+    }
+  },
+  "reference": {
+    "truth_alerts": 37073,
+    "truth_alerts_by_level": {
+      "emergency": 18932,
+      "urgent": 18141
+    },
+    "patients_with_urgent_alert": 10671,
+    "scores_insufficient_share": 0.0638,
+    "quarantined_in_source": 2742,
+    "best_case_vs_truth": {
+      "reference_alerts": 37073,
+      "stream_alerts": 37048,
+      "duplicate_deliveries": 0,
+      "matched": 36807,
+      "identical_id": 36730,
+      "recall": 0.9928,
+      "precision": 0.9935,
+      "missed": 266,
+      "spurious": 241,
+      "onset_shift_min_mean": 0.07
+    }
+  },
+  "producer": {
+    "messages": 2134327,
+    "seconds": 18.8,
+    "msgs_per_sec": 113748
+  },
+  "watermark_sweep": [
+    {
+      "watermark_min": 0,
+      "seconds": 160.4,
+      "rows_per_sec": 13308,
+      "batches": 44,
+      "late_readings_dropped": 3593,
+      "peak_state_rows": {
+        "applyInPandasWithState": 740,
+        "dedupeWithinWatermark": 49041
+      },
+      "vs_truth": {
+        "reference_alerts": 37073,
+        "stream_alerts": 37034,
+        "duplicate_deliveries": 0,
+        "matched": 36732,
+        "identical_id": 36647,
+        "recall": 0.9908,
+        "precision": 0.9918,
+        "missed": 341,
+        "spurious": 302,
+        "onset_shift_min_mean": 0.07
+      },
+      "vs_best_case": {
+        "reference_alerts": 37048,
+        "stream_alerts": 37034,
+        "duplicate_deliveries": 0,
+        "matched": 36973,
+        "identical_id": 36965,
+        "recall": 0.998,
+        "precision": 0.9984,
+        "missed": 75,
+        "spurious": 61,
+        "onset_shift_min_mean": 0.0
+      },
+      "alert_delay_min": {
+        "median": 0.04,
+        "p99": 0.5,
+        "share_over_15min": 0.0026
+      },
+      "quarantined": 4919
+    },
+    {
+      "watermark_min": 15,
+      "seconds": 164.4,
+      "rows_per_sec": 12980,
+      "batches": 44,
+      "late_readings_dropped": 3267,
+      "peak_state_rows": {
+        "applyInPandasWithState": 742,
+        "dedupeWithinWatermark": 49041
+      },
+      "vs_truth": {
+        "reference_alerts": 37073,
+        "stream_alerts": 37031,
+        "duplicate_deliveries": 0,
+        "matched": 36738,
+        "identical_id": 36651,
+        "recall": 0.991,
+        "precision": 0.9921,
+        "missed": 335,
+        "spurious": 293,
+        "onset_shift_min_mean": 0.07
+      },
+      "vs_best_case": {
+        "reference_alerts": 37048,
+        "stream_alerts": 37031,
+        "duplicate_deliveries": 0,
+        "matched": 36979,
+        "identical_id": 36969,
+        "recall": 0.9981,
+        "precision": 0.9986,
+        "missed": 69,
+        "spurious": 52,
+        "onset_shift_min_mean": 0.01
+      },
+      "alert_delay_min": {
+        "median": 0.04,
+        "p99": 0.5,
+        "share_over_15min": 0.0026
+      },
+      "quarantined": 4920
+    },
+    {
+      "watermark_min": 60,
+      "seconds": 160.1,
+      "rows_per_sec": 13330,
+      "batches": 44,
+      "late_readings_dropped": 2544,
+      "peak_state_rows": {
+        "applyInPandasWithState": 751,
+        "dedupeWithinWatermark": 49041
+      },
+      "vs_truth": {
+        "reference_alerts": 37073,
+        "stream_alerts": 37034,
+        "duplicate_deliveries": 0,
+        "matched": 36752,
+        "identical_id": 36667,
+        "recall": 0.9913,
+        "precision": 0.9924,
+        "missed": 321,
+        "spurious": 282,
+        "onset_shift_min_mean": 0.07
+      },
+      "vs_best_case": {
+        "reference_alerts": 37048,
+        "stream_alerts": 37034,
+        "duplicate_deliveries": 0,
+        "matched": 36993,
+        "identical_id": 36985,
+        "recall": 0.9985,
+        "precision": 0.9989,
+        "missed": 55,
+        "spurious": 41,
+        "onset_shift_min_mean": 0.01
+      },
+      "alert_delay_min": {
+        "median": 0.04,
+        "p99": 0.5,
+        "share_over_15min": 0.0026
+      },
+      "quarantined": 4921
+    },
+    {
+      "watermark_min": 240,
+      "seconds": 160.0,
+      "rows_per_sec": 13338,
+      "batches": 44,
+      "late_readings_dropped": 426,
+      "peak_state_rows": {
+        "applyInPandasWithState": 781,
+        "dedupeWithinWatermark": 56988
+      },
+      "vs_truth": {
+        "reference_alerts": 37073,
+        "stream_alerts": 37045,
+        "duplicate_deliveries": 0,
+        "matched": 36789,
+        "identical_id": 36708,
+        "recall": 0.9923,
+        "precision": 0.9931,
+        "missed": 284,
+        "spurious": 256,
+        "onset_shift_min_mean": 0.07
+      },
+      "vs_best_case": {
+        "reference_alerts": 37048,
+        "stream_alerts": 37045,
+        "duplicate_deliveries": 0,
+        "matched": 37030,
+        "identical_id": 37026,
+        "recall": 0.9995,
+        "precision": 0.9996,
+        "missed": 18,
+        "spurious": 15,
+        "onset_shift_min_mean": 0.0
+      },
+      "alert_delay_min": {
+        "median": 0.04,
+        "p99": 0.5,
+        "share_over_15min": 0.0026
+      },
+      "quarantined": 4930
+    }
+  ],
+  "exactly_once": {
+    "naive": {
+      "restarts": 1,
+      "alert_rows": 37873,
+      "distinct_alerts": 37034,
+      "duplicate_alert_rows": 839,
+      "rows_from_crashed_batch": 1678,
+      "fenced_batches": null
+    },
+    "exactly_once": {
+      "restarts": 1,
+      "alert_rows": 37034,
+      "distinct_alerts": 37034,
+      "duplicate_alert_rows": 0,
+      "rows_from_crashed_batch": 839,
+      "fenced_batches": 44
+    },
+    "full_replay_new_checkpoint": {
+      "alerts_before": 37034,
+      "alerts_after": 37034,
+      "fence_id": "vitals_news2:50aa86e97857"
+    }
+  },
+  "bench_seconds": 1323.0
+}
